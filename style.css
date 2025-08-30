@@ -1,0 +1,111 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #2e2d2d;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    text-align: center;
+    color: rgb(45, 245, 205);
+    line-height: 1
+}
+.container p{
+    color: white;
+    font-size: 1.2em;
+}
+
+.pricing-table{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px 0;
+   flex-wrap: wrap;
+}
+.card{
+    background: linear-gradient(145deg, #ef6262, #6765e7);
+    border-radius: 10px;
+    box-shadow: 6px 6px 10px rgba(47, 215, 245, 0.3);
+    padding: 10px;
+    width: 360px;
+    transition: transform 0.2s;
+}
+.card:hover{
+    transform: translateY(-10px);
+    border: 2px solid aquamarine;
+}
+.card .material-icons,
+.card h2,
+.card p {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card .material-icons{
+    font-size: 40px;
+   padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius:50%;
+    width: 50px;
+    height: 50px;
+    margin-left: 39%;
+    color:aquamarine;
+}
+.card h2{
+    margin: 10px 0;
+    color: rgb(244, 246, 245);
+}
+.card .price{
+    font-size: 2em;
+    margin-top: 10px;
+    color:aquamarine ;    
+}
+.price span{
+    font-size: 0.5em;
+    color: #eee8e8;
+    margin-top: 10px;
+
+}
+.card p{
+    font-size: 1em;
+    margin: 10px 0;
+    color: #eee8e8;}
+.card ul{
+    list-style: none;
+    padding: 10px;
+    margin: 20px 0;
+    color: aquamarine;
+    border-top: 1px solid #eee8e8;
+    
+}
+.card ul li{
+    margin: 10px 0;
+}
+button{
+    background: aquamarine;
+    color: #121111;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    font-weight: bold;
+    width: 100%;
+}
+button:hover{
+    transform: scale(0.9);
+    background: #fff;
+}
+.disabled{
+    opacity: 0.5;
+    pointer-events: none;
+}
+.footer{
+    background-color: #121111;
+    color: rgb(237, 232, 232);
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
